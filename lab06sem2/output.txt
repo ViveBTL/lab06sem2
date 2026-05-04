@@ -1,0 +1,21 @@
+=== Original list ===
+ToyotaCamry | 6.2 / 9.8 / 7.5 | 210 km/h | 181 hp
+HondaCivic | 4.7 / 6.3 / 5.2 | 200 km/h | 158 hp
+LadaGranta | 7 / 10.5 / 8.1 | 178 km/h | 98 hp
+KiaRio | 5.4 / 8.1 / 6.4 | 195 km/h | 123 hp
+TeslaModelS | 0 / 0 / 0 | 250 km/h | 510 hp
+
+=== After sorting by mixed consumption ===
+TeslaModelS | 0 / 0 / 0 | 250 km/h | 510 hp
+HondaCivic | 4.7 / 6.3 / 5.2 | 200 km/h | 158 hp
+KiaRio | 5.4 / 8.1 / 6.4 | 195 km/h | 123 hp
+ToyotaCamry | 6.2 / 9.8 / 7.5 | 210 km/h | 181 hp
+LadaGranta | 7 / 10.5 / 8.1 | 178 km/h | 98 hp
+
+=== Copied vector ===
+ToyotaCamry | 6.2 / 9.8 / 7.5 | 210 km/h | 181 hp
+HondaCivic | 4.7 / 6.3 / 5.2 | 200 km/h | 158 hp
+LadaGranta | 7 / 10.5 / 8.1 | 178 km/h | 98 hp
+KiaRio | 5.4 / 8.1 / 6.4 | 195 km/h | 123 hp
+TeslaModelS | 0 / 0 / 0 | 250 km/h | 510 hp
+

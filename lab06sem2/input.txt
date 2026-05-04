@@ -1,0 +1,5 @@
+ToyotaCamry 6.2 9.8 7.5 210 181
+HondaCivic 4.7 6.3 5.2 200 158
+LadaGranta 7.0 10.5 8.1 178 98
+KiaRio 5.4 8.1 6.4 195 123
+TeslaModelS 0.0 0.0 0.0 250 510
